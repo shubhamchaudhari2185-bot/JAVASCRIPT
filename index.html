@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="weather-card">
+
+    <div class="search-box">
+      <input type="text" class="city-input" placeholder="Enter city name">
+      <button class="search-btn">🔍</button>
+    </div>
+    <div class="quick-cities">
+      <button class="city-btn" data-city="Ahmedabad">Ahmedabad</button>
+      <button class="city-btn" data-city="Surat">Surat</button>
+      <button class="city-btn" data-city="Vadodara">Vadodara</button>
+      <button class="city-btn" data-city="Rajkot">Rajkot</button>
+      <button class="city-btn" data-city="Gandhinagar">Gandhinagar</button>
+      <button class="city-btn" data-city="Junagadh">Junagadh</button>
+    </div>
+    <div class="location-info">
+      <h2 class="city-name">Ahmedabad</h2>
+      <p class="date-time"></p>
+    </div>
+
+    <div class="weather-main">
+      <img class="weather-icon" src="https://openweathermap.org/img/wn/01d@4x.png" alt="weather">
+      <h1 class="temperature">25°C</h1>
+      <h3 class="weather-description">Clear Sky</h3>
+    </div>
+
+    <div class="details">
+      <div class="box">
+        <h4>Humidity</h4>
+        <p class="humidity">60%</p>
+      </div>
+      <div class="box">
+        <h4>Wind Speed</h4>
+        <p class="wind">10 km/h</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

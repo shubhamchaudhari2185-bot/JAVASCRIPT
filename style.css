@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200") center/cover no-repeat;
+}
+
+.weather-card {
+  width: 400px;
+  padding: 25px;
+  text-align: center;
+  color: white;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.city-input {
+  flex: 1;
+  height: 45px;
+  border: none;
+  outline: none;
+  padding: 0 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.search-btn {
+  width: 50px;
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+.search-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.quick-cities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.city-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.city-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.location-info {
+  margin: 20px 0;
+}
+
+.city-name {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.date-time {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.weather-main {
+  margin: 20px 0;
+}
+
+.weather-icon {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.temperature {
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+.weather-description {
+  font-size: 18px;
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+
+.details {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.box {
+  flex: 1;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.box h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  opacity: 0.8;
+}
+
+.box p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .weather-card {
+    width: 95%;
+  }
+
+  .details {
+    flex-direction: column;
+  }
+}
+
